@@ -242,8 +242,8 @@ Ian and François
 
 Dear TPAC Breakout Session Chairs,
 
-Room name, zoom, and other information about your breakout session tomorrow is available in the TPAC breakout calendar:<br/>
-  https://www.w3.org/calendar/tpac2024/breakout-sessions/
+Room name, zoom, and other information about your TPAC 2025 breakout session is available in the TPAC breakout calendar:<br/>
+  https://www.w3.org/calendar/tpac2025/breakout-sessions/
 
 Thank you again for organization a session. We ask that you be sure to organize the agenda so that it is of interest to the broader TPAC community.
 
