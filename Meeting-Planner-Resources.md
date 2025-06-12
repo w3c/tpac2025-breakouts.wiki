@@ -278,7 +278,7 @@ Ian and François
 **Subject**: TPAC breakouts follow-up<br/>
 **Bcc**: Session chairs
 
-Dear TPAC Breakout Chairs,
+Dear TPAC 2025 Breakout Chairs,
 
 Thank you for running a TPAC breakout session [1]. We would like to make it easy for the people who participated in your breakout and the broader W3C community to find out how it went. To that end:
 
@@ -303,4 +303,4 @@ Thank you!
 With kind regards,<br/>
 Ian and François
 
-[1] https://github.com/w3c/tpac2024-breakouts/issues
+[1] https://github.com/w3c/tpac2025-breakouts/issues
