@@ -1,38 +1,39 @@
 # Calendar 
 
-* 11 June
-  * At Strategy call raise topic of breakouts and role of Strategy team surfacing hot topics.
-* 14 June 
+* @@
   * Registration opens
-* 17 June
+* 15 July
   * [Call for TPAC Breakouts](#call-for-tpac-breakouts)
   * Start looking at session proposals to determine if they are "out of scope" because they look like meeting agenda items.
-* 7 August
+* @@ 
+  * At Strategy call raise topic of breakouts and role of Strategy team surfacing hot topics.
+* 17 September
   * [Reminder of Call for TPAC Breakouts](#reminder-of-call-for-tpac-breakouts)
-* 9 September
+* 15 October
   * [Second Reminder of Call for TPAC Breakouts](#second-reminder-of-call-for-tpac-breakouts)
-* 11 September
+* 16 October
   * Determine tracks and label sessions accordingly. Share list of tracks with W3C staff.
-  * NEXT TIME: Ask team to review proposals (e.g., to identify potential risks such as commercial sessions, opportunities to combine, etc.)
+  * Ask team to review proposals (e.g., to identify potential risks such as commercial sessions, opportunities to combine, etc.)
   * Review session proposals to see if any can be combined, or if they are "out of scope" because they look like group meeting agenda items.
-* 15 September
+* 22 October
   * Deadline for submitting proposals.
-* 16 September
+* 27 October
   * Review sessions (e.g., to see whether all session chairs have registered)
   * Assign initial list to a grid and add to calendar.
   * Share with Team to detect any comments and ask Team to sign up for any sessions (as assignees in the issues)
   * Announce [Draft breakout schedule available](#draft-breakout-schedule-available)
-* 22 September
+* 3 November
   * Add zoom links to stable schedule
   * Change calendar entries to confirmed
   * Announce [Stable breakout schedule available](#stable-breakout-schedule-available)
-* 24 September
+* 5 November
   * Announce [Reminder about key TPAC breakout session actions](#reminder-about-key-breakout-session-actions)
-* 25 September: Breakouts
+* 10-13 November: Breakout sessions during TPAC
   * Any last-minute changes?
   * Join and watch #tpac-help
   * Set up IRC bots
-* 1 October:
+  * Assign any new proposals made during TPAC to breakout slots on Thursday afternoon.
+* 24 November
   * [Post-TPAC thank you and request for minutes](#post-tpac-thank-you-and-request-for-minutes)
 
 # Breakout buddy volunteers
