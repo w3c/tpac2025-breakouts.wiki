@@ -101,9 +101,9 @@ Dear Chairs / Advisory Committee Representative / TPAC Registrants,
 TPAC 2025 [1] is only about 8 weeks away! If you plan to propose a breakout session,
 please take a moment to do so and help generate momentum for the week's agenda.
 We would like to receive most breakout session proposals no later than 22 October 
-so that we may schedule most breakout sessions on Monday, Tuesday, and Wednesday
-during TPAC. We expect to use the Thursday breakout slot for session proposals we
-receive once TPAC is underway.
+so that we may reduce the risk of conflicts as we allocate them to Monday, Tuesday, 
+and Wednesday breakout slots. We expect to use the Thursday breakout slot for session 
+proposals we receive once TPAC is underway.
 
 To view proposed sessions:<br/>
    https://github.com/w3c/tpac2025-breakouts/issues
