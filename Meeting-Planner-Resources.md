@@ -132,7 +132,7 @@ Ian and François
 
 ## Second Reminder of Call for TPAC Breakouts
 
-**Subject**: One Week Left to propose a TPAC Breakout Session<br/>
+**Subject**: Please propose TPAC 2025 Breakout Sessions by 22 October<br/>
 
 > Other copies of this message:
 > * Marcomm will send to w3c-ac-members, chairs
@@ -140,31 +140,31 @@ Ian and François
 
 Dear Chairs / Advisory Committee Representative / TPAC Registrants, 
 
-TPAC 2024 [1] is just two weeks away! If you plan to propose a breakout
-session, please do so before 15 September.
+TPAC 2025 [1] is just a few weeks away! If you plan to propose a breakout session, please do so before 22 October.
 
-We have already received around 50 proposals:<br/>
-   https://github.com/w3c/tpac2024-breakouts/issues
+We have already received around @@ proposals:<br/>
+   https://github.com/w3c/tpac2025-breakouts/issues
 
 If any of those sessions are of particular interest to you, we encourage you to express support through GitHub emojis.
 
 For information about good practices, proposing a session, and more, see:<br/>
-   https://github.com/w3c/tpac2024-breakouts/
+   https://github.com/w3c/tpac2025-breakouts/
 
 Upcoming schedule:
-* 15 September: Deadline for session proposals.  
-* 19 September: Announcement of stable breakout calendar. Room name and Zoom information will be available in the TPAC breakout calendar.
-* 24 September: Announcement with reminder of key actions during your session
-* 25 September: Day of your session
+* 22 October: Deadline for breakout session proposals to be scheduled Monday, Tuesday, and Wednesday
+* 3 November: Announcement of stable breakout calendar. Room name and Zoom information will be available in the TPAC breakout calendar
+* 5 November: Announcement with reminder of key actions during your session
+* 10-12 November: Scheduled breakout sessions
+* 13 November: Slot reserved for breakout sessions proposed during TPAC
 
-Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202024%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
+Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202025%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
 
-For other questions about TPAC, please write to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202024%20Breakout%20sessions)>.
+For other questions about TPAC, please write to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202025%20Breakout%20sessions)>.
 
 With kind regards,<br/>
 Ian and François
 
-[1] https://www.w3.org/2024/09/TPAC/
+[1] https://www.w3.org/2025/11/TPAC/
 
 ## Draft breakout schedule available
 
