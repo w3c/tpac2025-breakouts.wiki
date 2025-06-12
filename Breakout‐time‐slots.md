@@ -13,4 +13,4 @@ For the first time, we will have breakout sessions on multiple days during TPAC 
 | | 2025-11-12 | 17:30 | 18:30 |
 | Thursday | 2025-11-13 | 17:00 | 18:00 |
 
-As usual, we expect to announce the breakout schedule shortly before the start of TPAC week. In response to feedback that people would like an opportunity to organize breakout sessions following TPAC discussions, we expect to use the Thursday afternoon slot for topics proposed during TPAC week.
+We expect to reserve the Thursday afternoon slot for topics proposed during TPAC week.
