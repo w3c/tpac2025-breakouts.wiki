@@ -39,53 +39,56 @@
 # Communications
 
 ## Call for TPAC Breakouts
-**Subject**: Call for TPAC 2024 Breakout Sessions<br/>
+**Subject**: Call for TPAC 2025 Breakout Sessions<br/>
 **Cc**: w3t-tpregister@w3.org
 
 > * Marcomm will send to w3c-ac-members, chairs
 
 Dear Chairs / Advisory Committee Representative, 
 
-We look forward to seeing you in California for TPAC 2024 [1].
+We look forward to seeing you in Japan for TPAC 2025 [1], 10-14 November in Kobe, Japan.
 
-On Wednesday, 25 September, we will hold our customary breakouts day, where TPAC participants determine the agenda and facilitate breakout sessions. These breakout sessions provide opportunities to introduce, discuss, and receive feedback on new topics that fall outside of the boundaries of existing W3C groups. 
+NEW: This year, in response to requests to reduce the number of sessions scheduled in parallel:
 
-ADD NEXT TIME:
-We ask that groups not use breakout sessions as extra time for their own meeting agendas. Group meetings should be scheduled on the other days of TPAC week. 
+* We have more slots (10, compared to 6 last year)
+* We plan to use fewer rooms in any given slot (no more than 10 rooms in parallel, compared to 14 last year)
+* We will continue to look for opportunities to reduce the total number of sessions (e.g., by asking proponents to combine related sessions).
+
+You can help us by making sure your sessions are intended for community discussion of topics. Sessions should not be used for group meetings or as extra time for their group meeting agendas. 
 
 Once again this year:
 
-* Participants will use GitHub to propose, discuss, and update session information. The meeting planners will automatically integrate this GitHub data into the TPAC 2024 site and breakout session calendar [2].
+* Participants will use GitHub to propose, discuss, and update session information. The meeting planners will automatically integrate this GitHub data into the TPAC 2025 site and breakout session calendar [2].
 * All breakout sessions will have both a physical and a virtual component: a room in the event venue with Zoom teleconference support. Zoom information will be available from the TPAC breakout calendar.
 * Breakouts that are public (the default) will be open to anyone to join remotely, free of charge, without a TPAC registration.
 
-This year we have space for more than 60 sessions between 8:30am and 5:15pm local time (along with breaks and lunch).
-
-If you have experience with TPAC breakouts and would like to be a
-"buddy" for a first-time breakout organizer, please let us know.
+If you have experience with TPAC breakouts and would like to be a "buddy" for a first-time breakout organizer, please let us know.
 
 To view proposed sessions:<br/>
-   https://github.com/w3c/tpac2024-breakouts/issues
+   https://github.com/w3c/tpac2025-breakouts/issues
 
 Before proposing a session, please see good practices for session chairs and how to propose a session:<br/>
    https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs
 
 To propose a session:<br/>
-   https://github.com/w3c/tpac2024-breakouts/issues/new?assignees=&labels=session&projects=&template=session.yml
+   https://github.com/w3c/tpac2025-breakouts/issues/new?assignees=&labels=session&projects=&template=session.yml
 
-We would like to receive all breakout session proposals no later than 15 September. 
+Session proposals received before 22 October will be scheduled during the breakout slots on Monday, Tuesday, and (mostly) Wednesday. We urge participants to propose breakout sessions by 22 October so that the meeting planners can work to resolve scheduling conflicts. On 
+3 November we expect to announce the breakout schedule for the first three days of the week.
 
-Once we have scheduled sessions, they will appear in the TPAC 2024 breakout calendar [2].
+NEW: Some TPAC attendees have indicated that they would like to schedule breakout sessions following discussions that happen at TPAC. For that reason, once TPAC has started attendees may propose additional breakout sessions. We will schedule those sessions during the Thursday afternoon breakout slot. We will allocate the sessions to that slot as we receive them.
 
-Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202024%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
+Once we have scheduled sessions, they will appear in the TPAC 2025 breakout calendar [2].
 
-For other questions about TPAC, please write to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202024%20Breakout%20sessions)>.
+Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202025%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
+
+For other questions about TPAC, please write to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202025%20Breakout%20sessions)>.
 
 With kind regards,<br/>
 Ian and François
 
-[1] https://www.w3.org/2024/09/TPAC/<br/>
-[2] https://www.w3.org/calendar/tpac2024/breakout-sessions/
+[1] https://www.w3.org/2025/11/TPAC/<br/>
+[2] https://www.w3.org/calendar/tpac2025/breakout-sessions/
 
 ## Reminder of Call for TPAC Breakouts
 **Subject**: Reminder of Call for TPAC 2024 Breakout Sessions (before 15 September)<br/>
