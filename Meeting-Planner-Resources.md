@@ -76,9 +76,9 @@ To propose a session:<br/>
 Session proposals received before 22 October will be allocated to the breakout slots on Monday, Tuesday, and (mostly) Wednesday. We urge participants to propose breakout sessions by 22 October so that the meeting planners can work to resolve scheduling conflicts. On 
 3 November we expect to announce the breakout schedule for the first three days of the week.
 
-NEW: Some TPAC attendees have indicated that they would like the option of scheduling breakout sessions in response to discussions that take place at TPAC. For that reason, once TPAC has started attendees may propose additional breakout sessions. We will allocate those sessions to the Thursday afternoon breakout slot. We will allocate the sessions to that slot as we receive them and they will appear in the TPAC calendar. We do not expect to send a separate announcement of the Thursday breakout sessions.
+NEW: Some TPAC attendees have indicated that they would like the option of scheduling breakout sessions in response to discussions that take place at TPAC. For that reason, once TPAC has started attendees may propose additional breakout sessions. We will allocate those sessions to the Thursday afternoon breakout slot. We will allocate the sessions to that slot as we receive them. We do not expect to send a separate announcement of the Thursday breakout sessions.
 
-Once we have scheduled sessions, they will appear in the TPAC 2025 breakout calendar [2].
+Once we have scheduled breakout sessions, they will appear in the TPAC 2025 breakout calendar [2].
 
 Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202025%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
 
