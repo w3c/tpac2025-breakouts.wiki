@@ -36,14 +36,9 @@
 * 24 November
   * [Post-TPAC thank you and request for minutes](#post-tpac-thank-you-and-request-for-minutes)
 
-# Breakout buddy volunteers
-
-* Wendy Reid
-
 # Communications
 
 ## Call for TPAC Breakouts
-**Date**: 17 June 2024<br/>
 **Subject**: Call for TPAC 2024 Breakout Sessions<br/>
 **Cc**: w3t-tpregister@w3.org
 
@@ -93,7 +88,6 @@ Ian and François
 [2] https://www.w3.org/calendar/tpac2024/breakout-sessions/
 
 ## Reminder of Call for TPAC Breakouts
-**Date**: 7 August 2024<br/>
 **Subject**: Reminder of Call for TPAC 2024 Breakout Sessions (before 15 September)<br/>
 
 > * Marcomm will send to w3c-ac-members, chairs
@@ -131,7 +125,7 @@ Ian and François
 [1] https://www.w3.org/2024/09/TPAC/
 
 ## Second Reminder of Call for TPAC Breakouts
-**Date**: 9 September 2024<br/>
+
 **Subject**: One Week Left to propose a TPAC Breakout Session<br/>
 
 > Other copies of this message:
@@ -169,7 +163,6 @@ Ian and François
 ## Draft breakout schedule available
 
 **From**: Ian<br/>
-**Date**: 16 September 2024<br/>
 **Subject**: Draft schedule for TPAC 2024 breakout sessions<br/>
 **Bcc**: TPAC Breakout Session Chairs (Emails available via breakout repo tool)
 
@@ -211,7 +204,6 @@ Ian and François
 
 ## Stable breakout schedule available
 **From**: Ian<br/>
-**Date**: 23 September 2024<br/>
 **Subject**: Stable schedule for TPAC 2024 breakout sessions<br/>
 **Bcc**: Registrants (list available from big meetings info in database)
 
@@ -241,7 +233,6 @@ Ian and François
 
 ## Reminder about Key TPAC Breakout Session Actions
 **From**: Ian<br/>
-**Date**: 24 September 2024<br/>
 **Subject**: Reminder about Key Breakout Session Actions<br/>
 **Bcc**: TPAC Breakout Session Chairs (Emails available via breakout repo tool)
 
@@ -280,7 +271,6 @@ Ian and François
 
 ## Post-TPAC thank you and request for minutes 
 **From**: Ian<br/>
-**Date**: 1 October 2024<br/>
 **Subject**: TPAC breakouts follow-up<br/>
 **Bcc**: Session chairs
 
