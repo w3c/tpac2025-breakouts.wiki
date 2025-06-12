@@ -27,8 +27,13 @@
   * Announce [Stable breakout schedule available](#stable-breakout-schedule-available)
 * 5 November
   * Announce [Reminder about key TPAC breakout session actions](#reminder-about-key-breakout-session-actions)
-* 10-13 November: Breakout sessions during TPAC
+* 10-12 November: Breakout sessions proposed before TPAC
   * Any last-minute changes?
+  * Join and watch #tpac-help
+  * Set up IRC bots
+  * Assign any new proposals made during TPAC to breakout slots on Thursday afternoon.
+* 13 November
+  * At noon local time: update schedule with any sessions proposed since 10 November.
   * Join and watch #tpac-help
   * Set up IRC bots
   * Assign any new proposals made during TPAC to breakout slots on Thursday afternoon.
