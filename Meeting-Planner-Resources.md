@@ -225,6 +225,8 @@ For session details (including room name and zoom information), please subscribe
 which we will update in case of any changes:<br/>
   https://www.w3.org/calendar/tpac2025/breakout-sessions/
 
+We will also update the calendar with any sessions proposed during TPAC and allocated to the Thursday breakout slot.
+
 Please do not share zoom links on social media (to avoid unwanted disruptions).
 
 Please review this year's health rules for attendees:<br/>
