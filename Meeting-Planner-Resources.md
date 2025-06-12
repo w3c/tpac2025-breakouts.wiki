@@ -232,6 +232,11 @@ Please do not share zoom links on social media (to avoid unwanted disruptions).
 Please review this year's health rules for attendees:<br/>
   https://www.w3.org/2025/11/TPAC/health.html
 
+Upcoming schedule:
+* 5 November: Announcement with reminder of key actions during your session
+* 10-12 November: Scheduled breakout sessions
+* 13 November: Slot reserved for breakout sessions proposed during TPAC
+
 With kind regards,<br/>
 Ian and François
 
