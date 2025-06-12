@@ -169,43 +169,43 @@ Ian and François
 ## Draft breakout schedule available
 
 **From**: Ian<br/>
-**Subject**: Draft schedule for TPAC 2024 breakout sessions<br/>
+**Subject**: Draft schedule for TPAC 2025 breakout sessions<br/>
 **Bcc**: TPAC Breakout Session Chairs (Emails available via breakout repo tool)
 
 Dear TPAC Breakout Session Chairs,
 
 We're pleased to announce a DRAFT schedule for TPAC breakout sessions, available in multiple formats:
 
-* Summary (as a grid in wide screens): https://www.w3.org/2024/09/TPAC/breakouts.html#grid<br/>
-* Detailed listing: https://www.w3.org/2024/09/TPAC/breakouts.html#intro
+* Summary (as a grid in wide screens): https://www.w3.org/2025/11/TPAC/breakouts.html#grid<br/>
+* Detailed listing: https://www.w3.org/2025/11/TPAC/breakouts.html#intro
 
-By 21 September (and as soon as you can), please:
+By 2 November (and as soon as you can), please:
  * Check the slot(s) assigned for your session. If you cannot live with it, please let us know.<br/>
  * If no session Chair will be in-person at TPAC, let us know either in your session proposal or by responding privately to this message.
 
-By 25 September, please:
+By 10 November, please:
  * Prepare for your session:<br/>
    https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#preparation-for-the-session
  * Add to your GitHub session any links to the agenda and/or slides.
 
 Remote participation will be possible for all breakout sessions. Zoom information will be added to the TPAC calendar [1] at the beginning of TPAC week.
 
+@@ VERIFY THIS @@<br/>
 A slide template is available if you wish to use it:<br/>
-https://www.w3.org/2024/Talks/TPAC/Templates/
-
-Note: We have created several "tracks" for thematically related sessions. For a given track, no two sessions are scheduled in the same time slot, except where this cannot be avoided given the limited number of time slots.
+https://www.w3.org/2025/Talks/TPAC/Templates/
 
 Upcoming schedule:
-* 23 September (approximately): Announcement of stable breakout calendar.
-* 24 September: Announcement with reminder of key actions during your session
-* 25 September: Day of your session
+* 3 November: Announcement of stable breakout calendar. Room name and Zoom information will be available in the TPAC breakout calendar
+* 5 November: Announcement with reminder of key actions during your session
+* 10-12 November: Scheduled breakout sessions
+* 13 November: Slot reserved for breakout sessions proposed during TPAC
 
 Thanks again for leading a session!
 
 With kind regards,<br/>
 Ian and François
 
-[1] https://www.w3.org/calendar/tpac2024/
+[1] https://www.w3.org/calendar/tpac2025/
 
 
 ## Stable breakout schedule available
