@@ -209,29 +209,26 @@ Ian and François
 
 ## Stable breakout schedule available
 **From**: Ian<br/>
-**Subject**: Stable schedule for TPAC 2024 breakout sessions<br/>
+**Subject**: Stable schedule for TPAC 2025 breakout sessions<br/>
 **Bcc**: Registrants (list available from big meetings info in database)
 
 Dear TPAC registrants,
 
-We're pleased to announce a stable schedule for Wednesday, 25 September TPAC breakout sessions, available in multiple formats:
+We're pleased to announce a stable schedule for TPAC breakout sessions allocated to slots on Monday, Tuesday, and Wednesday. The schedule is available in multiple formats:
 
-* Summary (alphabetical order or grid format depending on browser window width): https://www.w3.org/2024/09/TPAC/breakouts.html#grid<br/>
-* Detailed listing: https://www.w3.org/2024/09/TPAC/breakouts.html#intro
+* Summary (alphabetical order or grid format depending on browser window width): https://www.w3.org/2025/11/TPAC/breakouts.html#grid<br/>
+* Detailed listing: https://www.w3.org/2025/11/TPAC/breakouts.html#intro
 
 Please note that since our announcement of the draft schedule we made several changes to accommodate additional requests. 
 
 For session details (including room name and zoom information), please subscribe to the breakout session calendar,
 which we will update in case of any changes:<br/>
-  https://www.w3.org/calendar/tpac2024/breakout-sessions/
+  https://www.w3.org/calendar/tpac2025/breakout-sessions/
 
 Please do not share zoom links on social media (to avoid unwanted disruptions).
 
-The timing of breaks and lunches is slightly different than other days of TPAC 2024, please see:<br/>
- https://www.w3.org/2024/09/TPAC/schedule.html#wednesday
-
 Please review this year's health rules for attendees:<br/>
-  https://www.w3.org/2024/09/TPAC/health.html
+  https://www.w3.org/2025/11/TPAC/health.html
 
 With kind regards,<br/>
 Ian and François
