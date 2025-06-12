@@ -117,8 +117,8 @@ Upcoming schedule:
 * 22 October: Deadline for breakout session proposals to be scheduled Monday, Tuesday, and Wednesday
 * 3 November: Announcement of stable breakout calendar. Room name and Zoom information will be available in the TPAC breakout calendar
 * 5 November: Announcement with reminder of key actions during your session
-* 10-12 November: Scheduled breakout sessions
-* 13 November: Slot reserved for breakout sessions proposed during TPAC
+* 10-12 November: Breakout sessions proposed before TPAC
+* 13 November: Breakout sessions proposed during TPAC
 
 Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202025%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
 
@@ -153,8 +153,8 @@ Upcoming schedule:
 * 22 October: Deadline for breakout session proposals to be scheduled Monday, Tuesday, and Wednesday
 * 3 November: Announcement of stable breakout calendar. Room name and Zoom information will be available in the TPAC breakout calendar
 * 5 November: Announcement with reminder of key actions during your session
-* 10-12 November: Scheduled breakout sessions
-* 13 November: Slot reserved for breakout sessions proposed during TPAC
+* 10-12 November: Breakout sessions proposed before TPAC
+* 13 November: Breakout sessions proposed during TPAC
 
 Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202025%20Breakout%20sessions) with any questions about the organization of TPAC breakouts.
 
@@ -196,8 +196,8 @@ https://www.w3.org/2025/Talks/TPAC/Templates/
 Upcoming schedule:
 * 3 November: Announcement of stable breakout calendar. Room name and Zoom information will be available in the TPAC breakout calendar
 * 5 November: Announcement with reminder of key actions during your session
-* 10-12 November: Scheduled breakout sessions
-* 13 November: Slot reserved for breakout sessions proposed during TPAC
+* 10-12 November: Breakout sessions proposed before TPAC
+* 13 November: Breakout sessions proposed during TPAC
 
 Thanks again for leading a session!
 
@@ -234,8 +234,8 @@ Please review this year's health rules for attendees:<br/>
 
 Upcoming schedule:
 * 5 November: Announcement with reminder of key actions during your session
-* 10-12 November: Scheduled breakout sessions
-* 13 November: Slot reserved for breakout sessions proposed during TPAC
+* 10-12 November: Breakout sessions proposed before TPAC
+* 13 November: Breakout sessions proposed during TPAC
 
 With kind regards,<br/>
 Ian and François
