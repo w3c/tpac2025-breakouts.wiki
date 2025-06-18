@@ -1,5 +1,7 @@
 For the first time, we will have breakout sessions on multiple days during TPAC week.
 
+The times listed are local [Japan Standard Time](https://www.timeanddate.com/worldclock/converter.html?p1=540); UTC+9.
+
 | Day | Date | Start time | End time |
 | ----------- | ------------- | ------------- | ------------- |
 | Monday | 2025-11-10 | 17:00 | 18:00 |
