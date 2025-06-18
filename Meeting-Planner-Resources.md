@@ -15,6 +15,7 @@
   * Review session proposals to see if any can be combined, or if they are "out of scope" because they look like group meeting agenda items.
 * 22 October
   * Deadline for submitting proposals.
+  * At nearby Strategy call attention to breakout sessions
 * 27 October
   * Review sessions (e.g., to see whether all session chairs have registered)
   * Assign initial list to a grid and add to calendar.
