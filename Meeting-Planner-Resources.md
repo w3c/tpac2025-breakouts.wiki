@@ -4,7 +4,6 @@
   * Registration opens
 * 15 July
   * [Call for TPAC Breakouts](#call-for-tpac-breakouts)
-  * Start looking at session proposals to determine if they are "out of scope" because they look like meeting agenda items.
 * @@ 
   * At Strategy call raise topic of breakouts and role of Strategy team surfacing hot topics.
 * 17 September
