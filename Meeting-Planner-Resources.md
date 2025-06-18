@@ -66,7 +66,7 @@ Once again this year:
 * All breakout sessions will have both a physical and a virtual component: a room in the event venue with Zoom teleconference support. Zoom information will be available from the TPAC breakout calendar.
 * Breakouts that are public (the default) will be open to anyone to join remotely, free of charge, without a TPAC registration.
 
-If you are a first-time breakout organizer and would like some coaching, please contact us.
+If you are a first-time breakout organizer and would like some help organizing your session, please contact us.
 
 To view proposed sessions:<br/>
    https://github.com/w3c/tpac2025-breakouts/issues
