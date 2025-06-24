@@ -54,7 +54,7 @@ We look forward to seeing you in Japan for TPAC 2025 [1], 10-14 November in Kobe
 
 NEW: This year, in response to requests to reduce the number of sessions scheduled in parallel:
 
-* We have more breakout slots (10, compared to 6 last year).
+* We have more breakout slots (9, compared to 6 last year).
 * We plan to use fewer rooms in any given slot (no more than 10 rooms in parallel, compared to 14 last year).
 * We will continue to look for opportunities to reduce the total number of sessions (e.g., by asking proponents to combine related sessions).
 
