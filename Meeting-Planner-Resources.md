@@ -26,7 +26,7 @@
   * Change calendar entries to confirmed
   * Announce [Stable breakout schedule available](#stable-breakout-schedule-available)
 * 5 November
-  * Announce [Reminder about key TPAC breakout session actions](#reminder-about-key-breakout-session-actions)
+  * Announce [Reminder about key TPAC breakout session actions](#reminder-about-key-tpac-breakout-session-actions)
 * 10-12 November: Breakout sessions proposed before TPAC
   * Any last-minute changes?
   * Join and watch #tpac-help
