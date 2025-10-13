@@ -89,7 +89,7 @@ Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subj
 For other questions about TPAC, please write to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202025%20Breakout%20sessions)>.
 
 With kind regards,<br/>
-Ian and François
+Alexandra Lacourba, on behalf of Ian Jacobs and François Daoust
 
 [1] https://www.w3.org/2025/11/TPAC/<br/>
 [2] https://www.w3.org/calendar/tpac2025/breakout-sessions/
@@ -130,7 +130,7 @@ Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subj
 For other questions about TPAC, please write to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202025%20Breakout%20sessions)>.
 
 With kind regards,<br/>
-Ian and François
+Alexandra Lacourba, on behalf of Ian Jacobs and François Daoust
 
 [1] https://www.w3.org/2025/11/TPAC/
 
@@ -166,7 +166,7 @@ Please [contact François Daoust and Ian Jacobs](mailto:ij@w3.org,fd@w3.org?Subj
 For other questions about TPAC, please write to <[w3t-tpregister@w3.org](mailto:w3t-tpregister@w3.org?Subject=Re%3A%20Call%20for%20TPAC%202025%20Breakout%20sessions)>.
 
 With kind regards,<br/>
-Ian and François
+Alexandra Lacourba, on behalf of Ian Jacobs and François Daoust
 
 [1] https://www.w3.org/2025/11/TPAC/
 
