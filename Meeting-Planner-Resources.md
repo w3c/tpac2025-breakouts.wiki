@@ -146,7 +146,7 @@ Dear Chairs / Advisory Committee Representative / TPAC Registrants,
 
 TPAC 2025 [1] is just a few weeks away! If you plan to propose a breakout session, please do so before 22 October.
 
-We have already received around @@ proposals:<br/>
+We have already received around 31 proposals:<br/>
    https://github.com/w3c/tpac2025-breakouts/issues
 
 If any of those sessions are of particular interest to you, we encourage you to express support through GitHub emojis.
