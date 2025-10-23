@@ -182,7 +182,7 @@ We're pleased to announce a DRAFT schedule for TPAC breakout sessions on Monday,
 Please note that we have not yet scheduled breakout sessions on Thursday afternoon; we are reserving those
 slots for session requests that arise during TPAC.
 
-The Monday, Tuesday, Wednesday schedule is available in multiple formats:
+The schedule will ultimately include the breakout sessions on all days. It is available in multiple formats:
 
 * Summary (as a grid in wide screens): https://www.w3.org/2025/11/TPAC/breakouts.html#grid<br/>
 * Detailed listing: https://www.w3.org/2025/11/TPAC/breakouts.html#intro
@@ -224,7 +224,7 @@ Dear TPAC registrants,
 
 We're pleased to announce a stable schedule for TPAC breakout sessions allocated to slots on Monday, Tuesday, and Wednesday. Please note that we have not yet scheduled breakout sessions on Thursday afternoon; we are reserving those slots for session requests that arise during TPAC.
 
-The schedule is available in multiple formats:
+The schedule will ultimately include the breakout sessions on all days. It is available in multiple formats:
 
 * Summary (alphabetical order or grid format depending on browser window width): https://www.w3.org/2025/11/TPAC/breakouts.html#grid<br/>
 * Detailed listing: https://www.w3.org/2025/11/TPAC/breakouts.html#intro
