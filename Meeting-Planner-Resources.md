@@ -217,7 +217,7 @@ Ian and François
 
 ## Stable breakout schedule available
 **From**: Ian<br/>
-**Subject**: Stable schedule for TPAC 2025 breakout sessions<br/>
+**Subject**: Stable schedule for TPAC 2025 breakout sessions on Monday, Tuesday, Wednesday<br/>
 **Bcc**: Registrants (list available from big meetings info in database)
 
 Dear TPAC registrants,
