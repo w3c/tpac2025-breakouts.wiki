@@ -182,7 +182,7 @@ We're pleased to announce a DRAFT schedule for TPAC breakout sessions on Monday,
 Please note that we have not yet scheduled breakout sessions on Thursday afternoon in order to leave space
 for session proposals inspired by discussion during TPAC.
 
-Here are the draft schedules for Monday, Tuesday, and Wednesday:
+Here are the draft schedules for Monday, Tuesday, and Wednesday:<br/>
  https://www.w3.org/2025/11/TPAC/schedule.html#monday<br/>
  https://www.w3.org/2025/11/TPAC/schedule.html#tuesday<br/>
  https://www.w3.org/2025/11/TPAC/schedule.html#wednesday
