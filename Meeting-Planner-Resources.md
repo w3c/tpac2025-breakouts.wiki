@@ -225,12 +225,14 @@ Ian and François
 
 Dear TPAC registrants,
 
-We're pleased to announce a stable schedule for TPAC breakout sessions allocated to slots on Monday, Tuesday, and Wednesday. Please note that we have not yet scheduled breakout sessions on Thursday afternoon; we are reserving those slots for session requests that arise during TPAC.
+We're pleased to announce a stable schedule for TPAC breakout sessions allocated to slots on Monday, Tuesday, and Wednesday. Please note that we have not yet scheduled breakout sessions on Thursday afternoon in order to leave space for session proposals inspired by discussion during TPAC.
 
-The schedule will ultimately include the breakout sessions on all days. It is available in multiple formats:
+Here are the stable schedules for breakouts on Monday, Tuesday, and Wednesday:<br/>
+ https://www.w3.org/2025/11/TPAC/schedule.html#monday<br/>
+ https://www.w3.org/2025/11/TPAC/schedule.html#tuesday<br/>
+ https://www.w3.org/2025/11/TPAC/schedule.html#wednesday
 
-* Summary (alphabetical order or grid format depending on browser window width): https://www.w3.org/2025/11/TPAC/breakouts.html#grid<br/>
-* Detailed listing: https://www.w3.org/2025/11/TPAC/breakouts.html#intro
+The schedule displays as a grid or listing depending on browser width.
 
 @@TO VERIFY@@
 Please note that since our announcement of the draft schedule we made several changes to accommodate additional requests. 
