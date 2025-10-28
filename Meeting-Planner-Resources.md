@@ -183,8 +183,8 @@ Please note that we have not yet scheduled breakout sessions on Thursday afterno
 for session proposals inspired by discussion during TPAC.
 
 Here are the draft schedules for Monday, Tuesday, and Wednesday:
- https://www.w3.org/2025/11/TPAC/schedule.html#monday
- https://www.w3.org/2025/11/TPAC/schedule.html#tuesday
+ https://www.w3.org/2025/11/TPAC/schedule.html#monday<br/>
+ https://www.w3.org/2025/11/TPAC/schedule.html#tuesday<br/>
  https://www.w3.org/2025/11/TPAC/schedule.html#wednesday
 
 The schedule displays as a grid or listing depending on browser width.
