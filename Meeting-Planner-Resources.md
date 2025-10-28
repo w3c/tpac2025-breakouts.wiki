@@ -182,21 +182,25 @@ We're pleased to announce a DRAFT schedule for TPAC breakout sessions on Monday,
 Please note that we have not yet scheduled breakout sessions on Thursday afternoon; we are reserving those
 slots for session requests that arise during TPAC.
 
-The schedule will ultimately include the breakout sessions on all days. It is available in multiple formats:
+The schedule will ultimately include the breakout sessions on all days. Here are the schedules for
+Monday, Tuesday, and Wednesday:
+ https://www.w3.org/2025/11/TPAC/schedule.html#monday
+ https://www.w3.org/2025/11/TPAC/schedule.html#tuesday
+ https://www.w3.org/2025/11/TPAC/schedule.html#wednesday
 
-* Summary (as a grid in wide screens): https://www.w3.org/2025/11/TPAC/breakouts.html#grid<br/>
-* Detailed listing: https://www.w3.org/2025/11/TPAC/breakouts.html#intro
+The schedule displays as a grid or listing depending on browser width.
 
 By 2 November (and as soon as you can), please:
- * Check the slot(s) assigned for your session. If you cannot live with it, please let us know.<br/>
- * If no session Chair will be in-person at TPAC, let us know either in your session proposal or by responding privately to this message.
+ * Check the slot(s) assigned for your session(s). If you cannot live with it, please let us know.<br/>
+ * If no session Chair will be in-person at TPAC, and we have not already discussed this, please 
+   let us know either in your session proposal or by responding privately to this message.
 
 By 10 November, please:
  * Prepare for your session:<br/>
    https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#preparation-for-the-session
- * Add to your GitHub session any links to the agenda and/or slides.
+ * Add to your session description in GitHub (not the calendar) any links to the agenda and/or slides.
 
-Remote participation will be possible for all breakout sessions. Zoom information will be added to the TPAC calendar [1] at the beginning of TPAC week.
+Remote participation will be possible for all breakout sessions. Zoom information will be added to the TPAC calendar [1] no later than the beginning of TPAC week.
 
 A slide template is available if you wish to use it:<br/>
 https://www.w3.org/2025/Talks/TPAC/Templates/
