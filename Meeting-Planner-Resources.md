@@ -174,7 +174,7 @@ Alexandra Lacourba, on behalf of Ian Jacobs and François Daoust
 
 **From**: Ian<br/>
 **Subject**: Draft schedule for TPAC 2025 breakout sessions on Monday, Tuesday, Wednesday<br/>
-**Bcc**: TPAC Breakout Session Chairs (Emails available via breakout repo tool)
+**Bcc**: TPAC Breakout Session Chairs (Emails available spreadsheet for breakouts)
 
 Dear TPAC Breakout Session Chairs,
 
@@ -257,7 +257,7 @@ Ian and François
 ## Reminder about Key TPAC Breakout Session Actions
 **From**: Ian<br/>
 **Subject**: Reminder about Key Breakout Session Actions<br/>
-**Bcc**: TPAC Breakout Session Chairs (Emails available via breakout repo tool)
+**Bcc**: TPAC Breakout Session Chairs (Emails available via spreadsheet for breakouts)
 
 Dear TPAC Breakout Session Chairs,
 
