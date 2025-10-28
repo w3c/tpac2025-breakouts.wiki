@@ -182,12 +182,12 @@ We're pleased to announce a DRAFT schedule for TPAC breakout sessions on Monday,
 Please note that we have not yet scheduled breakout sessions on Thursday afternoon in order to leave space
 for session proposals inspired by discussion during TPAC.
 
-Here are the draft schedules for Monday, Tuesday, and Wednesday:<br/>
+Here are the draft schedules for breakouts on Monday, Tuesday, and Wednesday:<br/>
  https://www.w3.org/2025/11/TPAC/schedule.html#monday<br/>
  https://www.w3.org/2025/11/TPAC/schedule.html#tuesday<br/>
  https://www.w3.org/2025/11/TPAC/schedule.html#wednesday
 
-The schedule displays as a grid or listing depending on browser width.
+Note that on Monday and Tuesday, group sessions and breakout sessions both appear in the schedule, but they do not overlap. The schedule displays as a grid or listing depending on browser width.
 
 By 2 November (and as soon as you can), please:
  * Check the slot(s) assigned for your session(s). If you cannot live with it, please let us know.<br/>
