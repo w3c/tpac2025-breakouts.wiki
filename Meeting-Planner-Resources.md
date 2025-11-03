@@ -20,11 +20,11 @@
   * Review sessions (e.g., to see whether all session chairs have registered)
   * Assign initial list to a grid and add to calendar.
   * Share with Team to detect any comments and ask Team to sign up for any sessions (as assignees in the issues)
-  * Announce [Draft breakout schedule available](#draft-breakout-schedule-available)
+  * Announce [Draft TPAC breakout schedule available](#draft-breakout-schedule-available)
 * 3 November
   * Add zoom links to stable schedule
   * Change calendar entries to confirmed
-  * Announce [Stable breakout schedule available](#stable-breakout-schedule-available)
+  * Announce [Stable TPAC breakout schedule available](#stable-breakout-schedule-available)
 * 5 November
   * Announce [Reminder about key TPAC breakout session actions](#reminder-about-key-tpac-breakout-session-actions)
 * 10-12 November: Breakout sessions proposed before TPAC
@@ -170,7 +170,7 @@ Alexandra Lacourba, on behalf of Ian Jacobs and François Daoust
 
 [1] https://www.w3.org/2025/11/TPAC/
 
-## Draft breakout schedule available
+## Draft TPAC breakout schedule available
 
 **From**: Ian<br/>
 **Subject**: Draft schedule for TPAC 2025 breakout sessions on Monday, Tuesday, Wednesday<br/>
@@ -218,7 +218,7 @@ Ian and François
 [1] https://www.w3.org/calendar/tpac2025/
 
 
-## Stable breakout schedule available
+## Stable TPAC breakout schedule available
 **From**: Ian<br/>
 **Subject**: Stable schedule for TPAC 2025 breakout sessions on Monday, Tuesday, Wednesday<br/>
 **Bcc**: Registrants (list available from big meetings info in database)
