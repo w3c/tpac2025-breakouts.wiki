@@ -244,9 +244,6 @@ We will also update the calendar with any sessions proposed during TPAC and allo
 
 Please do not share zoom links on social media (to avoid unwanted disruptions).
 
-Please review this year's health rules for attendees:<br/>
-  https://www.w3.org/2025/11/TPAC/health.html
-
 Upcoming schedule:
 * 5 November: Announcement with reminder of key actions during your session
 * 10, 11, 12 November: Breakout sessions that were proposed before TPAC
