@@ -234,7 +234,6 @@ Here are the stable schedules for breakouts on Monday, Tuesday, and Wednesday:<b
 
 The schedule displays as a grid or listing depending on browser width.
 
-@@TO VERIFY@@
 Please note that since our announcement of the draft schedule we made several changes to accommodate additional requests. 
 
 For session details (including room name and zoom information), please subscribe to the breakout session calendar,
