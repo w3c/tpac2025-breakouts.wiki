@@ -276,7 +276,7 @@ During your session, please:
 
 * Start your Zoom session by pushing the "Breakout session" entry on the device in your room.
 * Find scribe(s). 
-* Remind people of policies: code of conduct, antitrust guidance, health policies, recording (if applicable).
+* Remind people of policies: code of conduct, antitrust guidance, recording (if applicable).
 * Be attentive to remote participants.
 * Before you adjourn, tell people where the conversation will continue.
 * When you adjourn, please end the Zoom sessions on the device in your room.
