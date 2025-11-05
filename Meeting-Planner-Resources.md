@@ -284,7 +284,7 @@ During your session, please:
 For more guidance on running your session (including participation policies), see:<br/>
 https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#running-the-session
 
-If you need help, you'll find us on #tpac-help<br/>
+If you need help, you'll find us on #tpac-help on IRC:<br/>
 https://irc.w3.org/?channels=tpac-help
 
 With kind regards,<br/>
