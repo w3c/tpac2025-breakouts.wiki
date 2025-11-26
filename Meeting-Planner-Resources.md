@@ -297,23 +297,23 @@ Ian and François
 
 Dear TPAC 2025 Breakout Chairs,
 
-Thank you for running a TPAC breakout session [1]. We would like to make it easy for the people who participated in your breakout and the broader W3C community to find out how it went. To that end:
+Thank you for running a TPAC breakout session [1]. We would like to make it easy for the people who participated in your breakout and the broader W3C community to find out how it went. We have updated breakout session descriptions with links to recordings and minutes that we were aware of. Here's how you can help:
 
-* Please update your session description on GitHub with links to any minutes, notes, slides, or other materials. Alternatively, you can send them to us and we will update your session. For instructions on how to edit a session description, see:<br/>
+* Please review your session description on GitHub and add links to any minutes, notes, slides, or other materials not already referenced. Alternatively, you can send them to us and we will update your session description. For instructions on how to edit a session description, see:<br/>
   https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#how-to-update-a-session-description
 
-* Please check the quality of the minutes and make any critical corrections.
+* Please check the quality of the minutes and make any critical corrections. For IRC minutes published on w3.org, please send us corrections by way of an updated HTML file.
 
-* Please make sure your meeting materials are publicly available. Where possible, we will copy meeting materials to w3.org for posterity.
+* Please make sure your meeting materials are publicly available. We will make an effort to copy slides and minutes hosted elsewhere to w3.org for posterity.
 
-* If you recorded your session through Zoom, we have the recordings already and will publish them soon; once done, please help us improve the quality of the automatically generated subtitles and transcript. Please be reminded of our recording policy:<br/>
-  https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions
+* If you recorded your session through Zoom, we have published it. If you need corrections to the transcript, please contact us.
 
 * To let people know where the discussion will continue (e.g., in a Community Group or mailing list), please add comments to the GitHub issue where you described your session.
 
 * Please **do not close** the issue associated with your session!
 
-We also welcome feedback on your experience organizing and running a breakout session so that we may continue to improve TPAC. You can provide feedback via the general TPAC survey or directly to us if you prefer. 
+We also welcome feedback on your experience organizing and running a breakout session so that we may continue to improve TPAC. You can provide feedback via the general TPAC survey or directly to us if you prefer. For the survey, see:<br/>
+   https://www.w3.org/wbs/35125/tpac202511/
 
 Thank you!
 
